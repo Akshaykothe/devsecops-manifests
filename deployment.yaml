@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: devsecops-demo
-        image: akshaykothe/devsecops-demo:latest
+        image: akshaykothe/devsecops-demo:16
         ports:
         - containerPort: 5000
 ---
